@@ -1,0 +1,6 @@
+{
+  "name": "Tyramo Projects",
+  "description": "Premium construction, renovations, waterproofing, and maintenance services in Gauteng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
